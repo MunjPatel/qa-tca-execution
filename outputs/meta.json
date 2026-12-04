@@ -1,0 +1,15 @@
+{
+  "n_orders": 180,
+  "n_symbols": 3,
+  "date_range": "2023-03-31 \u2013 2024-12-26",
+  "mean_is_pov_bps": -1.57,
+  "mean_is_twap_bps": -1.35,
+  "mean_is_ac_bps": -1.39,
+  "best_algo": "POV",
+  "mean_vwap_slip_bps": -1.74,
+  "mean_markout_1d_bps": -0.93,
+  "mean_markout_5d_bps": 5.74,
+  "mi_beta_pov": -46.093,
+  "mi_r2_pov": 0.001,
+  "pct_orders_better_than_vwap": 54.4
+}
