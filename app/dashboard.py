@@ -1,8 +1,7 @@
-"""QA-03 TCA Execution – Streamlit Dashboard.
+"""TCA Execution – Streamlit Dashboard.
 
-Launch:
-  streamlit run 03_qa_tca_execution/app/dashboard.py
-  (from the portfolio/projects root)
+Launch from the repo root:
+  streamlit run app/dashboard.py
 """
 from __future__ import annotations
 
@@ -17,10 +16,8 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # ── Path bootstrap ────────────────────────────────────────────────────────────
-ROOT = Path(__file__).resolve().parents[1]      # 03_qa_tca_execution/
-PORTFOLIO = ROOT.parents[1]                     # projects/
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(PORTFOLIO))
 
 from shared.plot_theme import COLORS, apply_plotly_theme  # noqa: E402
 

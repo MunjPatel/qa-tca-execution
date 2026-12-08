@@ -1,11 +1,9 @@
-"""QA-03 TCA Execution – MVP Runner.
+"""TCA Execution – MVP Runner.
 
-Usage
------
-  python 03_qa_tca_execution/scripts/run_mvp.py
-  python scripts/run_mvp.py          (from project root)
+Usage (from repo root):
+  python scripts/run_mvp.py
 
-Outputs land in 03_qa_tca_execution/outputs/.
+Outputs land in outputs/.
 """
 from __future__ import annotations
 
@@ -15,10 +13,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 # ── Path bootstrap ────────────────────────────────────────────────────────────
-ROOT = Path(__file__).resolve().parents[1]      # 03_qa_tca_execution/
-PORTFOLIO = ROOT.parents[1]                     # projects/
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(PORTFOLIO))
 
 load_dotenv(ROOT / ".env")
 
