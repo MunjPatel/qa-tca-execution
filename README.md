@@ -23,6 +23,9 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://tca-execution.streamlit.app/](https://tca-execution.streamlit.app/)
 Falls back to synthetic OHLCV if Databento is unavailable. `.env` is gitignored.
 
 ## Project layout
